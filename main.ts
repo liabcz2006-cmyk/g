@@ -1,2 +1,3 @@
-f=require('fs'),[n]=f.readdirSync('/input/'),k=s=>s.split('\t')[1].replace(/\d+/g,x=>x.padStart(99,0));
-f.writeFileSync('/output/'+n.slice(0,-2)+'out',f.readFileSync('/input/'+n).toString().split('\n').slice(0,-1).sort((a,b)=>(k(a)>k(b))-(k(a)<k(b))).join('\n')+'\n')
+import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
+const [node] = readdirSync('/input/'), value = line => line.split('\t') [1].replace(/\d+/g, value => value.padStart (90, 0));
+writeFileSync('/output/' + node.slice(0, -2) + 'out', readFileSync('/input/' + node, 'utf8').split('\n').slice(0, -1).sort((a, b) =>(value(a) > value(b))-(value(a) < value(b))).join('\n') + '\n')
